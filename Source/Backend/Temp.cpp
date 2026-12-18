@@ -15,7 +15,7 @@ typedef IPlatform& (__stdcall* GetPlatformFunc)();
 #pragma comment(lib, "netapi32.lib")
 #pragma comment(lib, "shlwapi.lib")
 
-// Retry version (hope it works)
+// Retry version
 
 enum CPU_PackageType
 {
@@ -438,7 +438,6 @@ bool g_GetRegistryValue(HKEY hRootKey, LPCWSTR keyPath, const wchar_t* valueName
 	return hr == ERROR_SUCCESS;
 }
 
-// 🙏🙏🙏🙏🙏🙏🙏
 bool InstallDriver(void)
 {
 	bool bRetCode = false;
@@ -662,7 +661,6 @@ int main(int argc, char **argv)
 {
 	
 	// Add a Boolean that will check if admin is running i will add it in the near future not now
-	// Made it :) (i hope it works)
 	if (!IsUserAdmin())
 		ShowError(_T("Make sure the program is running as Admin for the Driver to load"), FALSE, 1);
 
